@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fc;
+    color: #222;
+}
+
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pricing h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.pricing > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.toggle input {
+    width: 45px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: #635bff;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.card h3 {
+    font-size: 38px;
+    color: #635bff;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.card ul li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.card button {
+    background: #635bff;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.card button:hover {
+    background: #4940d8;
+}
+
+.popular {
+    border: 2px solid #635bff;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .popular {
+        transform: none;
+    }
+
+    .pricing h1 {
+        font-size: 28px;
+    }
+}
